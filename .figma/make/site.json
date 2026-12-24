@@ -1,1 +1,11 @@
-{}
+{
+  "title": "haseel",
+  "description": "Helps businesses manage receivables, automate customer follow-ups, and coordinate collections with an AI-powered workflow.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
